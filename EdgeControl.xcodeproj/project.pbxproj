@@ -617,11 +617,9 @@
 				LastUpgradeCheck = 1630;
 				TargetAttributes = {
 					C39108212599C90CB5C41F34 = {
-						DevelopmentTeam = CNRZ47Y629;
 						ProvisioningStyle = Automatic;
 					};
 					FB33E4AC7A3FA22BCE769CA5 = {
-						DevelopmentTeam = CNRZ47Y629;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -873,7 +871,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = CNRZ47Y629;
+				DEVELOPMENT_TEAM = EVNNUL2F2G;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/EdgeControl/Info.plist;
@@ -974,10 +972,14 @@
 				CODE_SIGN_ENTITLEMENTS = Sources/EdgeControlWidgets/EdgeControlWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = CNRZ47Y629;
+				DEVELOPMENT_TEAM = EVNNUL2F2G;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = Sources/EdgeControlWidgets/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = ai.pakslab.edgecontrol.widgets;
 				PRODUCT_NAME = EdgeControlWidgets;
 				SDKROOT = macosx;
@@ -992,10 +994,14 @@
 				CODE_SIGN_ENTITLEMENTS = Sources/EdgeControlWidgets/EdgeControlWidgets.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = CNRZ47Y629;
+				DEVELOPMENT_TEAM = EVNNUL2F2G;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = Sources/EdgeControlWidgets/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = ai.pakslab.edgecontrol.widgets;
 				PRODUCT_NAME = EdgeControlWidgets;
 				SDKROOT = macosx;
@@ -1012,7 +1018,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = CNRZ47Y629;
+				DEVELOPMENT_TEAM = EVNNUL2F2G;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Sources/EdgeControl/Info.plist;
